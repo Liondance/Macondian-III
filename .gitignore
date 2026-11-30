@@ -1,0 +1,26 @@
+#
+# .gitignore
+#
+
+# Hidden stuff
+.secret
+
+#
+# TS & JS
+#
+
+# package modules
+node_modules
+node_modules.*
+
+# package lock
+bun.lock
+package-lock.json
+
+#
+# C++
+#
+
+*.o
+*.s
+*.exe
