@@ -5,7 +5,7 @@ Bienvenidos a la **tercera edición** de la serie ***"The Macondian"***.
 ## Instrucciones
 - Lee primero este documento.
 - Lee los archivos de la carpeta «history» siguiendo su orden numérico.
-- Lee el archivo «suggestions.md» que se proporciona.
+- Lee el archivo «sugerencias.md» que se proporciona.
 
 ## Notas sobre la evaluación
 Vamos a desvelar cómo se cocina todo esto: puede que algunas partes te gusten más que otras. «The Macondian», que llega ya a su tercera edición, es *deliberadamente* distinta a las evaluaciones habituales, especialmente en los campos STEM. Antes de la era de la IA, tenía sentido que los docentes plantearan preguntas precisas, con definiciones y requisitos tan bien elaborados y detallados que rozaban el nivel de unas especificaciones formales. Los estudiantes debían:
